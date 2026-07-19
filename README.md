@@ -35,6 +35,7 @@ Compilation of English learning resources taken from the slack community of Colo
 - https://www.duolingo.com/ Practice english
 - https://tinycards.duolingo.com/ Practice vocabulary
 - https://www.wordreference.com/es/ Dictionary with pronunciations
+- https://www.lingua-e.com/es/a1?utm_source=github English learning app for Spanish-speaking developers. Covers standups, code reviews, pull requests, and technical interviews.
 
 # Books
 
