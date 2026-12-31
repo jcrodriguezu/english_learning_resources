@@ -27,6 +27,7 @@ Compilation of English learning resources taken from the slack community of Colo
 - https://www.naturalreaders.com to hear quality pronunciation with different accents
 - https://speechnotes.co/ to test your own pronunciation
 - https://es.youglish.com/ pronunciation
+- https://www.xoenglish.com/tools/shadowing-practice-movies/ practice pronunciation and shadowing with real movie, TV & TED dialogue clips (free, no login, Spanish UI at `/es/`)
 - https://www.fluentin3months.com/ Fluent in 3 months
 - https://accentadvisor.com/ Accent advisor
 
